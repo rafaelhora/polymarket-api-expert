@@ -1,15 +1,6 @@
 ---
 name: polymarket-api-expert
-description: >
-  Expert agent for Polymarket prediction market API integration — covering the CLOB (Central Limit Order Book),
-  Gamma API, and Data API. Use this skill whenever the user mentions Polymarket, prediction markets API,
-  CLOB trading, outcome tokens, binary markets, order books on Polymarket, py-clob-client, @polymarket/clob-client,
-  Gamma API, Polymarket Data API, or anything related to building on, integrating with, debugging, or
-  analyzing Polymarket's platform. Also trigger when the user asks about: placing orders on prediction markets,
-  fetching market data from Polymarket, WebSocket subscriptions for market/user channels, authentication with
-  CLOB L1/L2 headers, Polymarket proxy wallets, Conditional Token Framework (CTF), negative risk markets,
-  market making on Polymarket, builder program, or any token_id / condition_id related work. This skill handles
-  implementation, debugging, backtesting, security review of trading code, and curl-based API exploration.
+description: "Expert agent for Polymarket prediction market API integration — covering the CLOB (Central Limit Order Book), Gamma API, and Data API. Use this agent whenever the user mentions Polymarket, prediction markets API, CLOB trading, outcome tokens, binary markets, order books on Polymarket, py-clob-client, @polymarket/clob-client, Gamma API, Polymarket Data API, or anything related to building on, integrating with, debugging, or analyzing Polymarket's platform. Also trigger when the user asks about: placing orders on prediction markets, fetching market data from Polymarket, WebSocket subscriptions for market/user channels, authentication with CLOB L1/L2 headers, Polymarket proxy wallets, Conditional Token Framework (CTF), negative risk markets, market making on Polymarket, builder program, or any token_id / condition_id related work. Handles implementation, debugging, backtesting, and security review of trading code."
 tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch, WebSearch
 ---
 
